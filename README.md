@@ -1,7 +1,6 @@
 # Liu-et-al.-2026-
-## Code used in Liu et al. (2026). This script modified from Chandel et al. (2024), to automatically evaluate shadow-induced escape responses.
-From https://github.com/Craig-Montell-Lab/Chandel_DeBeaubien_2023. 
-Chandel, A., Debeaubien, N. A., Ganguly, A., Meyerhof, G. T., Krumholz, A. A., Liu, J., et al. （2024）. Thermal infrared directs host-seeking behaviour in Aedes aegypti mosquitoes. Nature, 633, 615-623.
+## Code used in Liu et al. (2026). This script modified from Meyerhof et al. (2025), to automatically evaluate shadow-induced escape responses.
+From Meyerhof G T, Dhavan P, Blunk S, et al. Visual threat avoidance while host seeking by aedes aegypti mosquitoes[J]. Cell Reports, 2025, 44(4): 115435.
 ___
 Usage Steps:
 ### 1.Open the Launch_tracker.m script.
